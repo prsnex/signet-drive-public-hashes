@@ -1,0 +1,26 @@
+{
+  "artifact": "signet-1.2.4-macos.zip",
+  "version": "1.2.4",
+  "source_tag": "v1.2.4",
+  "build_commit_sha": "18114017776679cf80ce897d9ef3e86f79fca783",
+  "built_at": "2026-12-05T04:37:57Z",
+  "notarized": true,
+  "zip_sha256": "b5a09b017c3346333a49af8823859a57919a9d7a9a244f24ba5acf6df94b6b2c",
+  "unsigned_binary_sha256": {
+    "macos_signet": "7d008a15edebb02a33163ae3adc4fc6e1f79d355fb38c44ea5cc330dfab0dee3",
+    "linux_helper": "e9fcb7a3ec2b320d185f9a19a74b3b49daed48f394a8517602afb60befe70720"
+  },
+  "toolchain": {
+    "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+    "cargo": "cargo 1.100.1 (3acc79c0c 2026-11-05)",
+    "linux_builder_image": "rust@sha256:18f976945a72e7862f00f6aa3b3c96e4abb0db4316dbb098498b0eb1b936c915",
+    "xcode": "Xcode 27.2 Build version 27B52",
+    "macos_sdk": "27.2",
+    "swiftc": "Apple Swift version 6.4.2 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)"
+  },
+  "reproducibility_pins": {
+    "cargo_target_dir": "/private/tmp/signet-repro/target",
+    "toolchain_path": "/private/tmp/signet-repro/toolchain",
+    "note": "F-REPRO-R3: ld-prime derives LC_UUID from link-input paths; a verifier must build with BOTH pins at these exact locations (see Open-Source-Plan, Verification flow)"
+  }
+}
